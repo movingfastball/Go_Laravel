@@ -1,0 +1,15 @@
+/app
+/node_modules
+/.vite
+/public/build
+/public/hot
+/bootstrap/ssr
+.env
+/storage/framework/air
+/storage/framework/air-queue
+.env
+/node_modules/
+/app.exe
+/tmp/
+/public/build/
+/public/hot
